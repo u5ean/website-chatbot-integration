@@ -1,4 +1,4 @@
-AI Website Chatbot SaaS (Next.js App Router + Supabase + OpenAI + Stripe)
+AI Website Chatbot SaaS (Next.js, Supabase, OpenAI, Stripe). It crawls a customer's website, then generates a script they paste into their site's <head> to add a pop-up chat bubble. The chatbot answers visitors using only that website's content.
 
 ## Progress & Next Steps
 
